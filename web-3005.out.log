@@ -1,0 +1,40 @@
+
+> sentinel-web@0.1.0 dev
+> next dev -p 3005
+
+   ▲ Next.js 15.3.0
+   - Local:        http://localhost:3005
+   - Network:      http://192.168.1.6:3005
+   - Experiments (use with caution):
+     ✓ typedRoutes
+
+ ✓ Starting...
+ ✓ Ready in 5.5s
+ ○ Compiling / ...
+ ✓ Compiled / in 24.7s (847 modules)
+ GET / 200 in 26341ms
+ GET / 200 in 144ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 7.8s (1650 modules)
+ GET /dashboard 200 in 8650ms
+ GET / 200 in 339ms
+ GET /dashboard 200 in 36ms
+ GET / 200 in 352ms
+ GET /dashboard 200 in 66ms
+ ✓ Compiled in 4.5s (1650 modules)
+ GET /dashboard 200 in 541ms
+ GET /dashboard 200 in 41ms
+ ✓ Compiled in 2.6s (1650 modules)
+ GET /dashboard 200 in 488ms
+ GET /dashboard 200 in 40ms
+ ✓ Compiled in 2.4s (1650 modules)
+ GET /dashboard 200 in 169ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.6s (1654 modules)
+ GET /dashboard 404 in 4181ms
+ GET /dashboard 200 in 2161ms
+ GET /dashboard 200 in 31ms
+ GET /dashboard 200 in 750ms
+ GET /_next/static/chunks/_app-pages-browser_node_modules_next_dist_client_dev_noop-turbopack-hmr_js.js 404 in 138ms
+ GET /dashboard 200 in 389ms
+ GET /dashboard 200 in 1532ms

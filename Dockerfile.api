@@ -1,0 +1,15 @@
+FROM python:3.13-slim
+
+WORKDIR /app
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+COPY apps/api/pyproject.toml ./apps/api/pyproject.toml
+COPY apps/api/app ./apps/api/app
+
+RUN pip install --no-cache-dir fastapi uvicorn[standard] pydantic-settings httpx pydantic langgraph langchain langchain-openai langchain-google-genai redis qdrant-client sqlalchemy psycopg[binary] python-multipart orjson sentry-sdk posthog
+
+EXPOSE 8000
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--app-dir", "/app/apps/api"]

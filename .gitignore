@@ -1,0 +1,14 @@
+node_modules
+.next
+.turbo
+.env
+.env.*
+dist
+build
+__pycache__
+.pytest_cache
+.venv
+venv
+.coverage
+coverage
+*.pyc
