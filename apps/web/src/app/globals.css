@@ -1,0 +1,440 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: #f4f4f2;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #111111;
+  text-rendering: geometricPrecision;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background: #03060d;
+  color: #f8fafc;
+}
+
+.light {
+  color-scheme: light;
+}
+
+@layer base {
+  ::selection {
+    background: #111111;
+    color: #ffffff;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+}
+
+@layer utilities {
+  .bg-aurora {
+    background: #f4f4f2;
+    background-image:
+      linear-gradient(#deded9 1px, transparent 1px),
+      linear-gradient(90deg, #deded9 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-panel,
+  :root:not(.dark) .dashboard-comfort .bg-white\/5,
+  :root:not(.dark) .dashboard-comfort .bg-white\/8,
+  :root:not(.dark) .dashboard-comfort .bg-black\/20,
+  :root:not(.dark) .dashboard-comfort .bg-slate-950\/50,
+  :root:not(.dark) .dashboard-comfort .bg-slate-950\/60,
+  :root:not(.dark) .dashboard-comfort .bg-slate-950\/70,
+  :root:not(.dark) .dashboard-comfort .bg-slate-950\/80,
+  :root:not(.dark) .dashboard-comfort .bg-neutral-950 {
+    background-color: #fbfaf7 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-white {
+    background-color: #ffffff !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .text-white,
+  :root:not(.dark) .dashboard-comfort .text-slate-100,
+  :root:not(.dark) .dashboard-comfort .text-slate-950 {
+    color: #111111 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .text-cyan-100,
+  :root:not(.dark) .dashboard-comfort .text-cyan-200,
+  :root:not(.dark) .dashboard-comfort .text-cyan-300 {
+    color: #036672 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .text-emerald-100,
+  :root:not(.dark) .dashboard-comfort .text-emerald-200,
+  :root:not(.dark) .dashboard-comfort .text-emerald-300 {
+    color: #087343 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .text-amber-100,
+  :root:not(.dark) .dashboard-comfort .text-amber-300,
+  :root:not(.dark) .dashboard-comfort .text-yellow-300 {
+    color: #8a5200 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .text-rose-200,
+  :root:not(.dark) .dashboard-comfort .text-rose-300 {
+    color: #9f1239 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .text-slate-200,
+  :root:not(.dark) .dashboard-comfort .text-slate-300,
+  :root:not(.dark) .dashboard-comfort .text-slate-400,
+  :root:not(.dark) .dashboard-comfort .text-slate-500,
+  :root:not(.dark) .dashboard-comfort .text-sky-300,
+  :root:not(.dark) .dashboard-comfort .text-lime-300,
+  :root:not(.dark) .dashboard-comfort .text-indigo-300 {
+    color: #595959 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .border-white\/10,
+  :root:not(.dark) .dashboard-comfort .border-cyan-300\/40,
+  :root:not(.dark) .dashboard-comfort .border-cyan-400\/15,
+  :root:not(.dark) .dashboard-comfort .border-cyan-400\/20,
+  :root:not(.dark) .dashboard-comfort .border-cyan-400\/30,
+  :root:not(.dark) .dashboard-comfort .border-cyan-400\/40,
+  :root:not(.dark) .dashboard-comfort .border-emerald-400\/20,
+  :root:not(.dark) .dashboard-comfort .border-emerald-400\/30 {
+    border-color: #d7d7d2 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-cyan-300,
+  :root:not(.dark) .dashboard-comfort .bg-cyan-400 {
+    background-color: #0e7490 !important;
+    color: #ffffff !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-cyan-300\/10,
+  :root:not(.dark) .dashboard-comfort .bg-cyan-400\/10 {
+    background-color: #e6f7fa !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-emerald-400\/10 {
+    background-color: #e9f8ef !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-amber-400\/10 {
+    background-color: #fff2d6 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-rose-400,
+  :root:not(.dark) .dashboard-comfort .bg-rose-300 {
+    background-color: #e11d48 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-rose-400\/10 {
+    background-color: #ffe8ee !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-lime-300 {
+    background-color: #65a30d !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-indigo-400 {
+    background-color: #4f46e5 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-slate-300 {
+    background-color: #64748b !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .hover\:bg-cyan-300:hover,
+  :root:not(.dark) .dashboard-comfort .hover\:bg-cyan-400\/10:hover,
+  :root:not(.dark) .dashboard-comfort .hover\:bg-rose-300:hover,
+  :root:not(.dark) .dashboard-comfort .hover\:bg-white\/10:hover,
+  :root:not(.dark) .dashboard-comfort .hover\:bg-white\/5:hover {
+    background-color: #ecece8 !important;
+    color: #111111 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .shadow-glow {
+    box-shadow: 0 1px 2px rgba(17, 17, 17, 0.04), 0 24px 60px rgba(17, 17, 17, 0.08) !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .bg-gradient-to-r {
+    background-image: linear-gradient(90deg, #0e7490, #16a34a, #84cc16) !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .rounded-\[36px\],
+  :root:not(.dark) .dashboard-comfort .rounded-\[32px\],
+  :root:not(.dark) .dashboard-comfort .rounded-\[28px\],
+  :root:not(.dark) .dashboard-comfort .rounded-\[24px\] {
+    border-radius: 16px !important;
+  }
+
+  .tracking-\[0\.16em\],
+  .tracking-\[0\.2em\],
+  .tracking-\[0\.22em\],
+  .tracking-\[0\.24em\],
+  .tracking-\[0\.26em\],
+  .tracking-\[0\.28em\],
+  .tracking-\[0\.35em\] {
+    letter-spacing: 0 !important;
+  }
+
+  :root:not(.dark) .dashboard-comfort .backdrop-blur-2xl {
+    backdrop-filter: none !important;
+  }
+
+  .dark .bg-aurora {
+    background: #07090d;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .dark header {
+    border-color: #1f2937;
+    background: rgba(7, 9, 13, 0.94);
+  }
+
+  .dark header .text-neutral-950 {
+    color: #f8fafc !important;
+  }
+
+  .dark header .text-neutral-700,
+  .dark header .text-neutral-500 {
+    color: #cbd5e1 !important;
+  }
+
+  .dark header .bg-white {
+    background-color: #101722 !important;
+  }
+
+  .dark header .border-neutral-200 {
+    border-color: #283445 !important;
+  }
+
+  .dark .dashboard-comfort .bg-white,
+  .dark .dashboard-comfort .bg-\[\#fbfaf7\],
+  .dark .dashboard-comfort .bg-neutral-50 {
+    background-color: #0d141f !important;
+  }
+
+  .dark .dashboard-comfort .bg-neutral-950 {
+    background-color: #05070b !important;
+  }
+
+  .dark .dashboard-comfort .border-neutral-200 {
+    border-color: #283445 !important;
+  }
+
+  .dark .dashboard-comfort .text-neutral-950 {
+    color: #f8fafc !important;
+  }
+
+  .dark .dashboard-comfort .text-neutral-700,
+  .dark .dashboard-comfort .text-neutral-600,
+  .dark .dashboard-comfort .text-neutral-500 {
+    color: #cbd5e1 !important;
+  }
+
+  .dark .dashboard-comfort .bg-white\/5,
+  .dark .dashboard-comfort .bg-white\/8,
+  .dark .dashboard-comfort .bg-black\/20,
+  .dark .dashboard-comfort .bg-slate-950\/50,
+  .dark .dashboard-comfort .bg-slate-950\/60,
+  .dark .dashboard-comfort .bg-slate-950\/70,
+  .dark .dashboard-comfort .bg-slate-950\/80 {
+    background-color: #101722 !important;
+  }
+
+  .dark .dashboard-comfort .border-white\/10,
+  .dark .dashboard-comfort .border-cyan-300\/40,
+  .dark .dashboard-comfort .border-cyan-400\/15,
+  .dark .dashboard-comfort .border-cyan-400\/20,
+  .dark .dashboard-comfort .border-cyan-400\/30,
+  .dark .dashboard-comfort .border-cyan-400\/40,
+  .dark .dashboard-comfort .border-emerald-400\/20,
+  .dark .dashboard-comfort .border-emerald-400\/30 {
+    border-color: #283445 !important;
+  }
+
+  .dark .dashboard-comfort .text-white,
+  .dark .dashboard-comfort .text-slate-100,
+  .dark .dashboard-comfort .text-slate-200 {
+    color: #f8fafc !important;
+  }
+
+  .dark .dashboard-comfort .text-slate-300,
+  .dark .dashboard-comfort .text-slate-400 {
+    color: #cbd5e1 !important;
+  }
+
+  .dark .dashboard-comfort .text-slate-500 {
+    color: #94a3b8 !important;
+  }
+
+  .dark .dashboard-comfort .shadow-glow {
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 22px 54px rgba(0, 0, 0, 0.3) !important;
+  }
+
+  .scrollbar-steady {
+    scrollbar-gutter: stable;
+  }
+
+  .dashboard-comfort {
+    --surface-gap: 1.5rem;
+  }
+
+  .dashboard-comfort > .grid {
+    gap: 2rem !important;
+  }
+
+  .dashboard-comfort .gap-2 {
+    gap: 0.75rem !important;
+  }
+
+  .dashboard-comfort .gap-3 {
+    gap: 1rem !important;
+  }
+
+  .dashboard-comfort .gap-4 {
+    gap: 1.25rem !important;
+  }
+
+  .dashboard-comfort .gap-5 {
+    gap: 1.75rem !important;
+  }
+
+  .dashboard-comfort .space-y-2 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 0.75rem !important;
+  }
+
+  .dashboard-comfort .space-y-3 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 1rem !important;
+  }
+
+  .dashboard-comfort .space-y-4 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 1.25rem !important;
+  }
+
+  .dashboard-comfort .p-3 {
+    padding: 1rem !important;
+  }
+
+  .dashboard-comfort .p-4 {
+    padding: 1.25rem !important;
+  }
+
+  .dashboard-comfort .p-5 {
+    padding: 1.5rem !important;
+  }
+
+  .dashboard-comfort .px-3 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .dashboard-comfort .py-2,
+  .dashboard-comfort .py-2\.5 {
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.75rem !important;
+  }
+
+  .dashboard-comfort p,
+  .dashboard-comfort span,
+  .dashboard-comfort button,
+  .dashboard-comfort input,
+  .dashboard-comfort select,
+  .dashboard-comfort textarea {
+    line-height: 1.55;
+  }
+
+  .dashboard-comfort input,
+  .dashboard-comfort select,
+  .dashboard-comfort textarea {
+    min-height: 48px;
+  }
+
+  .dashboard-comfort .widget-grid {
+    align-items: start;
+  }
+
+  .dashboard-comfort .widget-card {
+    min-width: 0;
+    overflow: hidden;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .dashboard-comfort .widget-card > .flex:first-child {
+    min-width: 0;
+  }
+
+  .dashboard-comfort .widget-card p,
+  .dashboard-comfort .widget-card h3,
+  .dashboard-comfort .widget-card h4,
+  .dashboard-comfort .widget-card span {
+    min-width: 0;
+  }
+
+  .dashboard-comfort .widget-card button,
+  .dashboard-comfort .widget-card [role="button"],
+  .dashboard-comfort .widget-card input,
+  .dashboard-comfort .widget-card select,
+  .dashboard-comfort .widget-card textarea {
+    max-width: 100%;
+  }
+
+  .dashboard-comfort .widget-card button,
+  .dashboard-comfort .widget-card [role="button"] {
+    min-height: 40px;
+  }
+
+  .dashboard-comfort .widget-card .truncate {
+    max-width: 100%;
+  }
+
+  .dashboard-comfort aside .widget-card {
+    height: 100%;
+  }
+
+  @media (max-width: 1499px) {
+    .dashboard-comfort {
+      --surface-gap: 1rem;
+    }
+
+    .dashboard-comfort > .grid {
+      gap: 1.25rem !important;
+    }
+
+    .dashboard-comfort .widget-card {
+      border-radius: 14px !important;
+    }
+
+    .dashboard-comfort .p-5 {
+      padding: 1.25rem !important;
+    }
+  }
+
+  @media (min-width: 1500px) {
+    .dashboard-comfort aside .widget-card {
+      height: auto;
+    }
+  }
+}
